@@ -1,21 +1,22 @@
-<<<<<<< HEAD
-# notes_ap
+# Notes App (`notes_ap`)
 
-A new Flutter project.
+A Flutter notes application built with Firebase.
+
+## Tech Stack
+
+- **Framework:** Flutter (Dart SDK `^3.14.0`)
+- **State Management:** `flutter_riverpod`
+- **Routing:** `go_router`
+- **UI:** `material_ui` & Material Design
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. **Install dependencies:**
+   ```bash
+   flutter pub get
+   ```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# Fire-Base-flutter-
->>>>>>> 1dd50dbf4ee600a0a08f803fa25767918403295a
+2. **Run the app:**
+   ```bash
+   flutter run
+   ```
